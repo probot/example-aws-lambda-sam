@@ -1,15 +1,15 @@
-const { suite } = require("uvu");
-const assert = require("uvu/assert");
+import { suite } from "uvu";
+import * as assert from "uvu/assert";
 
-const { default: nock } = require("nock");
+import nock from "nock";
 nock.disableNetConnect();
 
-const {
+import {
   Probot,
   ProbotOctokit,
-} = require("@probot/adapter-aws-lambda-serverless");
+} from "@probot/adapter-aws-lambda-serverless";
 
-const app = require("./app");
+import app from "./app.js";
 
 /** @type {import('probot').Probot */
 let probot;

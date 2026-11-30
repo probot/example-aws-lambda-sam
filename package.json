@@ -2,6 +2,7 @@
   "name": "@probot/example-aws-lambda-serverless",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Probot & AWS Lambda example",
   "main": "app.js",
   "scripts": {
